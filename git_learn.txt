@@ -46,4 +46,19 @@ git commit -m 'my first commit'
 10 show the history 
 git log
 
-11 
+11 connect local repo to github repo
+git remote add origin https://github.com/aayushpatidar0924-dotcom/git-day2.git
+    origin = GitHub repo ka shortcut naam
+
+12 check the local repo to github repo connection
+git remote -v
+
+13 change the url
+git remote set-url origin new-url
+
+14 Local commits → remote (GitHub) pe bhejna
+git push -u origin main (only first time)
+       or
+git push
+
+15
