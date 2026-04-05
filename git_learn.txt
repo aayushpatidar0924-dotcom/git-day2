@@ -1,0 +1,49 @@
+git - git is a version control 
+      it can be trak the code history
+github - github is a cloud platfrom
+      it can be store the code
+
+1 show the version of the git
+git -- version 
+
+2 git setup
+git config --global user.name "Aayush"
+git config --global user.email "your@email.com"
+
+3 show all configration info in git
+git config --list 
+
+4 create project folder
+mkdir git-day1
+cd git-day1
+
+5 create .git folder it is a brain of git
+git init
+    .git/
+        hooks/: Yaha scripts hoti hain jo automatically run hoti hain
+        info/: local custom settings
+        logs/: Ye history track karta hai:
+        objects/: database of the git,a data insert into objects in runs commit command (parmanant storge)
+        refs/: Yaha branches ka data hota hai
+        COMMIT_EDITMSG: Last commit ka message store hota hai
+        config: Tumhari settings
+        description: Mostly GitHub / bare repos me use hota hai
+        HEAD pointer: (current position)
+        index: it is temporary storg, a data insert in nuns git add command
+
+6 create a txt file
+touch index.txt
+
+7 show the status of all files
+git status
+
+8 add files in git
+git add . /or/ git add file_name.extantion
+
+9 save all changes
+git commit -m 'my first commit'
+
+10 show the history 
+git log
+
+11 
